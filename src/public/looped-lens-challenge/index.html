@@ -63,6 +63,7 @@
   <h2 class="reveal">Updates <span aria-hidden="true">❗</span></h2>
   <div class="prose reveal">
     <ul class="rule-list">
+      <li><strong>November 30:</strong> Phase 1 closes on Friday, December 4 at 11:59 PM AoE. Your Phase 1 entry will be your last submission, not your best scoring one, so please make sure your final submission is the one you want evaluated. Winners will be announced on Monday, December 7. Check Phase 1 details <a href="#phase-1">here</a>.</li>
       <li><strong>November 24:</strong> We clarified the rules of the ongoing competition, specifically how we define a readout and what information is allowed to be used. In short: 1) each readout is one lens applied to one layer visit, and all readouts of a prompt are taken at the same single token position; 2) readouts may not be built, filtered or reranked using the prompt's text. Please check your lens against the clarified rules <a href="#rule-clarifications">here</a>. We will remove submissions that go against them, to be fair to everyone. (We acknowledge that, in general lens research, reading from more positions or more layers can make sense. However, for a large-scale competition, we have to keep it simple and scalable.)</li>
     </ul>
   </div>
@@ -161,7 +162,7 @@
     </div>
     <div>
       <dt>Dates</dt>
-      <dd>Phase one opens on November 23. Its closing date will be announced here.</dd>
+      <dd>Phase 1 opened on November 23 and closes on Friday, December 4 at 11:59 PM AoE. Its winners will be announced on Monday, December 7, and so will Phase 2. See <a href="#phase-1">how Phase 1 closes</a>.</dd>
     </div>
     <div>
       <dt>What makes a valid submission?</dt>
@@ -182,6 +183,54 @@
     </div>
   </dl>
   <!-- <p class="note reveal">The <a href="https://github.com/ndif-team/looped-lens-challenge">repository</a> has the exact format and limits.</p> -->
+</section>
+
+<section class="section" id="phase-1">
+  <h2 class="reveal">Phase 1</h2>
+  <div class="prose reveal">
+    <p>Phase 1 closes on Friday, December 4 at 11:59 PM AoE.</p>
+  </div>
+  <dl class="rules reveal">
+    <div>
+      <dt>Your entry</dt>
+      <dd>Your Phase 1 entry will be selected as your last submission, not your best scoring one. This lets you choose which submission you think will generalize best, so please make sure your final submission is the one you want evaluated.</dd>
+    </div>
+    <div>
+      <dt>Scoring</dt>
+      <dd>After submissions close, we will evaluate each final entry on our held-out datasets. Your final Phase 1 score will be 20% of your public leaderboard score and 80% of your held-out score.</dd>
+    </div>
+    <div>
+      <dt>Results</dt>
+      <dd>Phase 1 winners will be announced on Monday, December 7. Before then, we will also review submissions to make sure they follow the competition rules. If we have questions about your submission, we will contact you directly.</dd>
+    </div>
+    <div>
+      <dt>Prizes</dt>
+      <dd>
+        <p class="prize-group">Final leaderboard</p>
+        <ul class="prizes">
+          <li><b>$1,500</b><span><span aria-hidden="true">🥇</span> 1st place</span></li>
+          <li><b>$1,000</b><span><span aria-hidden="true">🥈</span> 2nd place</span></li>
+          <li><b>$500</b><span><span aria-hidden="true">🥉</span> 3rd place</span></li>
+        </ul>
+        <p class="prize-group">Additional prizes</p>
+        <ul class="prizes">
+          <li><b>$500</b><span>Top submission on the public leaderboard</span></li>
+          <li><b>$500</b><span>Best scientific contribution (judged by organizers)</span></li>
+        </ul>
+      </dd>
+    </div>
+    <div>
+      <dt>Prize rules</dt>
+      <dd>Each participant is only eligible for one prize per phase. Submissions or participants found to not comply with the competition instructions or participation rules will not be eligible for any prizes. Prizes will be paid out only after the full competition ends, which may be after the New Year.</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="section" id="phase-2">
+  <h2 class="reveal">Phase 2</h2>
+  <div class="prose reveal">
+    <p>Phase 2 will be announced on Monday, December 7. This phase will also have a larger prize pool!</p>
+  </div>
 </section>
 
 <section class="section" id="take-part">
@@ -220,7 +269,7 @@ export NDIF_API_KEY=...</code></pre>
       <div>Write your lens in <code>submission/lenses.py</code>. For each question it reads up to 10 of the model's 48 effective layers and returns 10 tokens from each. Trained weights go on the Hugging Face Hub and are loaded with <code>lenses.fetch</code>.</div>
     </li>
     <li>
-      <div>Submit. The team name is needed the first time only, and one NDIF account is one team. Your best score appears on the <a href="https://ndif-looped-lens-challenge.hf.space/">leaderboard</a>.</div>
+      <div>Submit. The team name is needed the first time only, and one NDIF account is one team. Your best score appears on the <a href="https://ndif-looped-lens-challenge.hf.space/">leaderboard</a>. Your Phase 1 entry is your last submission, not your best one: see <a href="#phase-1">how Phase 1 closes</a>.</div>
       <pre><code>python submit.py --team "My Team" --wait
 python submit.py --status</code></pre>
     </li>
