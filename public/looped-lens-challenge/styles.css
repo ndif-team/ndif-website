@@ -162,12 +162,21 @@ ol, ul { padding: 0; list-style: none; }
 .rules { margin-top: 2rem; }
 .rules > div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 1.5rem; padding: 1rem 0; border-top: 1px solid var(--silver); }
 .rules > div:last-child { border-bottom: 1px solid var(--silver); }
+/* Phase 1 ends without that last line: the next section's rule follows it. */
+#phase-1 .rules > div:last-child { border-bottom: 0; padding-bottom: 0; }
 .rules dt { font-weight: 700; color: var(--ink); }
 .rules dd { text-wrap: pretty; }
 .rules dd > * + * { margin-top: .6rem; }
 .rule-list { list-style: disc; padding-left: 1.2rem; }
 .rule-list li + li { margin-top: .25rem; }
 .rules var { font: 400 .92em var(--mono); color: var(--ink); }
+/* The prizes: each amount, then what it is for, under the name of its group. */
+.prize-group { font-weight: 700; font-size: .9375rem; color: var(--slate); }
+.rules dd > .prizes + .prize-group { margin-top: 1.25rem; }
+.rules dd > .prizes { margin-top: .3rem; }
+.prizes li { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); column-gap: .75rem; align-items: baseline; }
+.prizes li + li { margin-top: .2rem; }
+.prizes b { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink); }
 
 /* ---------- take part ---------- */
 
