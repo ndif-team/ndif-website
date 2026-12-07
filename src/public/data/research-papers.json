@@ -476,6 +476,16 @@
     "image": "/images/How-Open-Must-Language-Models-be-to-Enable-Reliable-Scientific-Inference.png"
   },
   {
+    "title": "Human-AI Chain-of-Thought, a collaborative workspace for sensemaking, visualization, steering, validation, and trust",
+    "authors": "Nathan Conklin, Chris North",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40014",
+    "description": "Researchers introduce a collaborative workspace that lets users inspect and revise the shared reasoning record between themselves and an AI throughout long conversations. By linking exchanges to evidence and reconstructed reasoning structures, the system supports deeper comprehension and more calibrated trust than traditional explainability tools focused on single answers.",
+    "category": "referencing",
+    "image": "/images/Human-AI-Chain-of-Thought-a-collaborative-workspace-for-sensemaking-visualization-steering-validation-and-trust.png"
+  },
+  {
     "title": "Interpretability Can Be Actionable",
     "authors": "Hadas Orgad, Fazl Barez, Tal Haklay, Isabelle Lee, Marius Mosbach, Anja Reusch, Naomi Saphra, Byron Wallace, Sarah Wiegreffe, Eric Wong, Ian Tenney, Mor Geva",
     "venue": "ICML 2026",
@@ -633,6 +643,16 @@
     "image": "/images/NCP-Verifier-Guided-Optimization-of-Weight-Space-Control-Policies.png"
   },
   {
+    "title": "NNbench: Benchmarking White-Box Interpretability Systems",
+    "authors": "Zikai Wang, Jaden Fried Fiotto-Kaufman, Adam Belfki, Gabriele Sarti, Emma Bortz, Cheng Tan, David Bau",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.00974",
+    "description": "Researchers introduce NNbench, a benchmark designed to bridge the gap between interpretability tools and real-world production systems for large language models. By evaluating several systems across different model sizes, the study reveals that current serving engines often fail to support essential interpretability tasks due to architectural constraints and inefficient data handling. The work also demonstrates how optimizing how internal model data is accessed can significantly reduce performance overhead, making real-time model inspection more practical.",
+    "category": "referencing",
+    "image": "/images/NNbench-Benchmarking-White-Box-Interpretability-Systems.png"
+  },
+  {
     "title": "One Lens, Many Worlds : A Capability-Typed Interface for World-Model Interpretability",
     "authors": "Bhavith Chandra Challagundla, Sanskar Pandey, Param Thakkar, Rishikesh Mallagundla, Yugandhar Reddy Gogireddy, Wenhao Lu, Hindol Roy Choudhury, Shravani Challagundla, Mohamed Deraz Nasr, Spursh Deshpande",
     "venue": "ArXiv 2026",
@@ -739,6 +759,16 @@
     "description": "Researchers are working to better understand how reward models influence the behavior of language models trained with reinforcement learning from human feedback (RLHF). By developing new tools and techniques, they aim to shed light on the complex relationships between these models and their training data. This increased transparency is crucial for building more trustworthy and reliable language models.",
     "category": "referencing",
     "image": "/images/reward-lens-A-Mechanistic-Interpretability-Library-for-Reward-Models.png"
+  },
+  {
+    "title": "Right Fact, Wrong Person: Tracing Shared-Source Retrieval Across Model Scales and Architectures",
+    "authors": "YuJie Huang, WenWu He, Zhuo-Xu Cui",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01038",
+    "description": "Language models often struggle to update information about one person without accidentally changing details about another person who shares the same fact. This research identifies a specific circuit in the model's attention mechanism that causes this \"spillover\" effect and demonstrates how to block it, allowing for precise edits without disrupting unrelated knowledge.",
+    "category": "uses_nnsight",
+    "image": "/images/Right-Fact-Wrong-Person-Tracing-Shared-Source-Retrieval-Across-Model-Scales-and-Architectures.png"
   },
   {
     "title": "Similar, but why? A Toolkit for Explaining Text Similarity",
@@ -1137,6 +1167,16 @@
     "description": "Explores how large language models (LLMs) represent and predict human emotions, revealing that larger models develop more complex hierarchical emotion structures and achieve better outcomes in negotiation tasks by accurately modeling counterparts' emotions. Also highlights ethical concerns, showing that LLMs exhibit persona biases, often misclassifying emotions for minority personas, raising important considerations for responsible deployment.",
     "category": "uses_ndif",
     "image": "/images/Emergence-of-Hierarchical-Emotion-Organization-in-Large-Language-Models.png"
+  },
+  {
+    "title": "Emergent Self-Monitoring in Large Language Models: Probing Internal State Awareness and Output Ownership",
+    "authors": "Aurther Nadeem",
+    "venue": "ArXiv 2025",
+    "year": 2025,
+    "url": "https://doi.org/10.5281/zenodo.18027538",
+    "description": "Researchers investigate whether large language models can recognize changes to their own internal states rather than just describing them. By directly manipulating model activations, they show that while models can sometimes steer their own internal representations, they struggle to detect or take ownership of externally induced changes. These findings highlight a gap between a model's ability to control its internal state and its awareness of that state.",
+    "category": "uses_nnsight",
+    "image": "/images/Emergent-Self-Monitoring-in-Large-Language-Models-Probing-Internal-State-Awareness-and-Output-Ownership.png"
   },
   {
     "title": "Epistemic Familiarity is Associated With Belief Stability in Large Language Models",
@@ -1588,7 +1628,7 @@
   {
     "title": "A generative benchmark creation framework for detecting common data table versions",
     "authors": "Daniel C. Fox, Aamod Khatiwada, Roee Shraga",
-    "venue": "Association for Computing Machinery",
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM) 2024",
     "year": 2024,
     "url": "https://dl.acm.org/doi/abs/10.1145/3627673.3679157",
     "description": "Introduces a novel framework using large language models (LLMs) to generate benchmarks for data versioning, addressing the lack of standardized evaluation methods in the field. The authors release VerLLM-v1, a benchmark with detailed documentation, version lineage, and complex transformations, facilitating better development and evaluation of data versioning techniques.",
