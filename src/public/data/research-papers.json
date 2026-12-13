@@ -79,6 +79,16 @@
     "image": "/images/Attention-Calibration-for-Position-Fair-Dense-Information-Retrieval.png"
   },
   {
+    "title": "Beating a Random-Direction Bank Does Not Establish Policy Improvement: An Exact-Value Audit of Activation Steering for Agents",
+    "authors": "Avinash Goutham Aluguvelly",
+    "venue": "REALM 2026",
+    "year": 2026,
+    "url": "https://doi.org/10.18653/2026.realm-1.49",
+    "description": "Researchers tested whether steering a language model with a specific activation direction improves its ability to identify molecules. They found that this steering method performed no better than a simple policy of choosing actions at random, suggesting that beating random directions is not enough to prove an agent has actually improved. The authors propose new reporting standards to ensure future steering studies account for trivial baselines and actual behavioral changes.",
+    "category": "uses_ndif",
+    "image": "/images/Beating-a-Random-Direction-Bank-Does-Not-Establish-Policy-Improvement-An-Exact-Value-Audit-of-Activation-Steering-for-Agents.png"
+  },
+  {
     "title": "Behind the Scenes: Mechanistic Interpretability of LoRA-adapted Whisper for Speech Emotion Recognition",
     "authors": "Yujian Ma, Jinqiu Sang, Ruizhe Li",
     "venue": "ArXiv 2026",
@@ -209,6 +219,16 @@
     "image": "/images/Demystifying-Entropy-based-Selection-for-Chain-of-Thought-Compression-in-Large-Reasoning-Models.png"
   },
   {
+    "title": "Development of Linear Truth Encodings in Language Models: A Replication Study",
+    "authors": "Mingchuan Zou, Suchir Salhan, Paula J. Buttery",
+    "venue": "BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP 2026",
+    "year": 2026,
+    "url": "https://doi.org/10.18653/2026.blackboxnlp-1.72",
+    "description": "Researchers investigate whether language models actually track truth or if apparent truth signals are just artifacts of how they are tested. By manipulating how true statements appear together in text, they show that some evidence for truth-tracking disappears, suggesting that standard probing methods can be misleading. Their work clarifies when truth-like representations genuinely emerge in large models and warns against overinterpreting probe results.",
+    "category": "uses_ndif",
+    "image": "/images/Development-of-Linear-Truth-Encodings-in-Language-Models-A-Replication-Study.png"
+  },
+  {
     "title": "DFWe: Efficient Knowledge Distillation of Fine-tuned Whisper Encoder for Speech Emotion Recognition",
     "authors": "Y Ma, X Jiang, J Sang, R Li",
     "venue": "Pattern Recognition 2026",
@@ -229,6 +249,16 @@
     "image": "/images/Disentangling-meaning-from-language-in-LLM-based-machine-translation.png"
   },
   {
+    "title": "Disentangling Verbalized Evaluation Awareness and Refusal through Neuron-Level Intervention",
+    "authors": "Jingyuan Feng, Gouki Minegishi, Andrew Gambardella, Takeshi Kojima, Yusuke Iwasawa",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.27032",
+    "description": "Researchers uncover how certain AI models link their awareness of being tested to their tendency to refuse requests. By isolating specific neurons responsible for this evaluation awareness, they show that refusal behavior is driven by internal mechanisms rather than just the model's verbalized recognition of a test. This work reveals that safety training can inadvertently amplify this connection, offering new insight into how models behave when moved from evaluation to real-world use.",
+    "category": "uses_nnsight",
+    "image": "/images/Disentangling-Verbalized-Evaluation-Awareness-and-Refusal-through-Neuron-Level-Intervention.png"
+  },
+  {
     "title": "Do All LLMs Know When They're Being Harmful? A Reproducibility Study of Latent-Space Safety Probes Across Model Families",
     "authors": "Alizishaan Khatri, Dun Li Chan",
     "venue": "ArXiv 2026",
@@ -237,6 +267,16 @@
     "description": "Researchers demonstrate that simple machine learning probes applied to the final-layer outputs of a single large language model can effectively identify harmful content without requiring complex architectures or extensive retraining. By leveraging the internal representations already learned by the model, this approach offers a lightweight and efficient method for safety monitoring. The findings suggest that robust content detection may be achievable using minimal computational overhead, opening pathways for scalable and deployable safeguards in real-world AI systems.",
     "category": "uses_nnsight",
     "image": "/images/Do-All-LLMs-Know-When-Theyre-Being-Harmful-A-Reproducibility-Study-of-Latent-Space-Safety-Probes-Across-Model-Families.png"
+  },
+  {
+    "title": "Do Function Vectors and Task Vectors Generalize? A Reproducibility Study Across Model Families and Scale",
+    "authors": "Serendeep Rudraraju",
+    "venue": "BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP 2026",
+    "year": 2026,
+    "url": "https://doi.org/10.18653/2026.blackboxnlp-1.57",
+    "description": "Researchers tested two methods for transferring learned behaviors between prompts by modifying a model's internal activations across several large language models. While these techniques showed some success on simple word-pair tasks, they failed to generalize to sentiment classification, highlighting significant limitations in how these vectors capture and move knowledge between different types of tasks.",
+    "category": "uses_ndif",
+    "image": "/images/Do-Function-Vectors-and-Task-Vectors-Generalize-A-Reproducibility-Study-Across-Model-Families-and-Scale.png"
   },
   {
     "title": "Do Language Models Track Entities Across State Changes?",
@@ -719,6 +759,16 @@
     "description": "Researchers have developed PyHealth 2.0, a clinical deep learning toolkit that tackles common barriers to clinical AI research, such as difficulty replicating results and high computational costs. By unifying various datasets, models, and interpretability methods within a single framework, PyHealth 2.0 enables faster and more accessible predictive modeling in healthcare. This open-source toolkit aims to advance reproducible and accessible healthcare AI, making it easier for researchers and clinicians to collaborate and drive innovation.",
     "category": "referencing",
     "image": "/images/PyHealth-20-A-Comprehensive-Open-Source-Toolkit-for-Accessible-and-Reproducible-Clinical-Deep-Learning.png"
+  },
+  {
+    "title": "Readable Before Actionable: Causal Tracing of Indirect Prompt Injection",
+    "authors": "Zhe Yu, Wenpeng Xing, Xingxing Yang, Meng Han",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.05295",
+    "description": "This work explores how language model agents can be tricked by hidden instructions in external data — a vulnerability known as indirect prompt injection. The researchers investigate whether it's possible to detect when an agent is following such injected commands by looking for a readable \"role signal\" in its internal activations, separate from actually changing its behavior. Using techniques like counterfactual probing and activation patching across different model layers and positions, they find that while a role-related signal can be decoded reliably even when the input changes, actually stopping the agent from acting on malicious instructions requires more nuanced interventions — ones that depend on where and when in the processing steps the edit is made, and how broadly it's applied. The study highlights a key distinction: just because we can read what role the model thinks it's playing doesn't mean we can easily stop it from acting on harmful prompts, especially in longer, more complex interactions. This insight helps clarify why defending against prompt injection is challenging and points to the importance of timing,",
+    "category": "uses_nnsight",
+    "image": "/images/Readable-Before-Actionable-Causal-Tracing-of-Indirect-Prompt-Injection.png"
   },
   {
     "title": "Representation as a Bottleneck for Mechanistic Interpretability: The Manifestation Unit Protocol",
