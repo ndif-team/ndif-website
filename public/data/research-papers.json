@@ -650,7 +650,8 @@
     "year": 2026,
     "url": "https://synoros.io/papers/meaning-on-a-video-card.pdf",
     "description": "This work introduces a record-keeping mechanism at the math-primitive level, designed to complement existing neural network inspection tools like TransformerLens and nnsight. By capturing low-level computational steps without altering the model’s behavior, it enables researchers to trace and replay internal operations with precision. The approach supports deeper mechanistic analysis by preserving the integrity of downstream computations for the user to re-execute as needed.",
-    "category": "referencing"
+    "category": "referencing",
+    "image": "/images/Meaning-on-a-Video-Card-Scalable-Lossless-Geometric-Primitives.png"
   },
   {
     "title": "Model Medicine: A Clinical Framework for Understanding, Diagnosing, and Treating AI Models",
@@ -1281,7 +1282,7 @@
   {
     "title": "If open source is to win, it must go public",
     "authors": "Joshua Tan, Nicholas Vincent, Katherine Elkins, Magnus Sahlgren",
-    "venue": "ArXiv 2025",
+    "venue": "ICML 2025",
     "year": 2025,
     "url": "https://arxiv.org/abs/2507.09296",
     "description": "Democratizing access to AI requires more than just open source models, as significant resources are needed to activate and maintain them. To make AI truly accessible and beneficial to all, a complementary approach is needed, focusing on public AI infrastructure and institutions that prioritize public interest. By building public infrastructure to support open source AI, we can unlock its full potential as a public good.",
